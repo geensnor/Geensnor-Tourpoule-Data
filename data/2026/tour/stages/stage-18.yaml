@@ -1,12 +1,22 @@
 ---
 number: 18
-route: Voiron - Orcières Merlette
+route: Voiron - Orcières-Merlette
 type: climb
 date: "2026-07-23"
-status: notStarted
-stageResults: null
+status: finished
+stageResults:
+  - Richard Carapaz
+  - Mauro Schmid
+  - Matteo Jorgenson
+  - Valentin Paret-Peintre
+  - Tobias Halland Johannessen
+  - Pablo Castrillo
+  - Raúl García Pierna
+  - Lenny Martinez
+  - Remco Evenepoel
+  - Tom Pidcock
 jerseyWearers:
   - jersey: De Gele Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
   - jersey: De Bolletjes Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar

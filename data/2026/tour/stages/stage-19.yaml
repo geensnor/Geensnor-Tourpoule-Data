@@ -3,10 +3,20 @@ number: 19
 route: Gap - Alpe d'Huez
 type: climb
 date: "2026-07-24"
-status: notStarted
-stageResults: null
+status: finished
+stageResults:
+  - Tadej Pogačar
+  - Lenny Martinez
+  - Richard Carapaz
+  - Sepp Kuss
+  - Tobias Halland Johannessen
+  - Isaac Del Toro
+  - Remco Evenepoel
+  - Mattias Skjelmose
+  - Paul Seixas
+  - Harold Tejada
 jerseyWearers:
   - jersey: De Gele Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
   - jersey: De Bolletjes Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar

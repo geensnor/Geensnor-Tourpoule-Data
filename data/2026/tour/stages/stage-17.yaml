@@ -1,12 +1,22 @@
 ---
 number: 17
 route: Chambéry - Voiron
-type: flat
+type: hills
 date: "2026-07-22"
-status: notStarted
-stageResults: null
+status: finished
+stageResults:
+  - Jasper Philipsen
+  - Mauro Schmid
+  - Olav Kooij
+  - Lewis Askey
+  - Rick Pluimers
+  - Huub Artz
+  - Clément Russo
+  - Mads Pedersen
+  - Michael Matthews
+  - Aaron Gate
 jerseyWearers:
   - jersey: De Gele Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
   - jersey: De Bolletjes Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
