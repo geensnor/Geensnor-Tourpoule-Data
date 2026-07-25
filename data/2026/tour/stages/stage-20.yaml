@@ -3,10 +3,20 @@ number: 20
 route: Le Bourg d'Oisans - Alpe d'Huez
 type: climb
 date: "2026-07-25"
-status: notStarted
-stageResults: null
+status: finished
+stageResults:
+  - Richard Carapaz
+  - Remco Evenepoel
+  - Sepp Kuss
+  - Tadej Pogačar
+  - Isaac Del Toro
+  - Jai Hindley
+  - Lenny Martinez
+  - Mattias Skjelmose
+  - Juan Ayuso
+  - Paul Seixas
 jerseyWearers:
   - jersey: De Gele Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
   - jersey: De Bolletjes Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
