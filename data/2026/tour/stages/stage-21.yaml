@@ -1,12 +1,22 @@
 ---
 number: 21
-route: Thoiry - Paris
+route: Paris - Paris
 type: flat
 date: "2026-07-26"
-status: notStarted
-stageResults: null
+status: finished
+stageResults:
+  - Mathieu Van Der Poel
+  - Jasper Philipsen
+  - Mads Pedersen
+  - Max Kanter
+  - Olav Kooij
+  - Matej Mohorič
+  - Rick Pluimers
+  - Anthony Turgis
+  - Clément Russo
+  - Milan Fretin
 jerseyWearers:
   - jersey: De Gele Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
   - jersey: De Bolletjes Trui
-    cyclist: ""
+    cyclist: Tadej Pogačar
